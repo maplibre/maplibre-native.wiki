@@ -1,4 +1,4 @@
-I am setting up OICD with AWS to avoid having to store long-lived secrets in the repo.
+OpenID Connect (OIDC) allows GitHub Workflows to access AWS. Refer to the following guide how this is set up.
 
 https://docs.github.com/en/actions/deployment/security-hardening-your-deployments/configuring-openid-connect-in-amazon-web-services
 
