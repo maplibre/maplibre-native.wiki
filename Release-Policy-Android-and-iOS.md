@@ -8,7 +8,7 @@
 
 ## Backporting
 
-We understand that MapLibre is used in large mission critical applications where updating to the latest version is not always immediately possible. We don't have the capacity to LTS releases, but we do want to facilitate backporting.
+We understand that MapLibre is used in large mission critical applications where updating to the latest version is not always immediately possible. We don't have the capacity to offer LTS releases, but we do want to facilitate backporting.
 
 1. Create an issue and request that a branch is created from the release you want to target. Also mention the feature or bugfix you want to backport.
 2. Once the branch is created, make a PR that includes the feature or bugfix targets this branch. Also update the relevant changelog.
