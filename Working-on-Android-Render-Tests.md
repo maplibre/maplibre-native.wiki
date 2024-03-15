@@ -52,4 +52,4 @@ Now download the `actual.png` in `metrics/integration/render-tests/background-co
 
 <img width="800" alt="image" src="https://github.com/maplibre/maplibre-native/assets/649392/04734c6a-9cf1-489a-b9bb-8d857581261c">
 
-Of we don't want to commit this change. But know you can add and debug Android render tests.
+Of we don't want to commit this change. But know you can add and debug (Android) render tests.
