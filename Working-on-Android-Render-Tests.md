@@ -19,7 +19,8 @@ Double click `android-render-test-runner-style.html`. Right click on the opened 
 Alternatively to download (and open) the results from the command line, use:
 
 ```
-adb shell "run-as org.maplibre.render_test_runner cat files/metrics/android-render-test-runner-style.html" > android-render-test-runner-style.html && open android-render-test-runner-style.html
+adb shell "run-as org.maplibre.render_test_runner cat files/metrics/android-render-test-runner-style.html" > android-render-test-runner-style.html
+open android-render-test-runner-style.html  # use xdg-open on Linux
 ```
 
 Now let's edit `metrics/integration/render-tests/background-color/literal/style.json`, change this line:
