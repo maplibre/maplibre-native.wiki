@@ -1,3 +1,5 @@
+## Refresh Maven Central Credentials
+
 When uploads to Maven Central fail due to permission errors, you need to refresh the `OSSRH_PASSWORD` secret.
 
 1. Log in to https://s01.oss.sonatype.org/ with the login details in Bitwarden.
