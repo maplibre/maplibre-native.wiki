@@ -9,9 +9,9 @@ We include debug symbols with every [Android release](https://github.com/maplibr
 
 <img width="400" alt="Screenshot 2024-05-30 at 14 02 51" src="https://github.com/maplibre/maplibre-native/assets/649392/eae0c2d1-c635-418a-9985-14857247a122">
 
-You can use [`ndk-stack`](https://developer.android.com/ndk/guides/ndk-stack), a tool that comes with every Android NDK install, to symbolicate crash reports. For example with a tombstone:
+You can use [`ndk-stack`](https://developer.android.com/ndk/guides/ndk-stack), a tool that comes with every Android NDK install, to symbolicate crash reports. For example with a tombstone from a device with the `arm64-v8a` architecture:
 ```
-./sdk/ndk/26.1.10909125/ndk-stack -dump /Users/bart/Downloads/bugreport/FS/data/tombstones/tombstone_49 --sym arm64-v8a/libmaplibre.so
+./sdk/ndk/26.1.10909125/ndk-stack -dump /Users/bart/Downloads/bugreport/FS/data/tombstones/tombstone_49 --sym debug-symbols/arm64-v8a/libmaplibre.so
 ```
 
-
+You can also copy the stack trace from your logcat window (often easier if it's a crash during development) and save it in a file. Note that logcat hides stack traces in the default view (scoped to your package); you'll need to remove the filter to see the stack trace after your app crashes. Begin copying at the initial line of asterisks as noted in the Google documentation.
