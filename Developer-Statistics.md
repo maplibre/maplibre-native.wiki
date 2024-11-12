@@ -19,3 +19,6 @@ The download statistics for Android need to be periodically manually extracted f
 [Full table can be found here](https://docs.google.com/spreadsheets/d/15aQN7mCGLKH_Ldmn1qG8LZJwamGBVcwPQnFdK-0orhU/edit?usp=sharing).
 
 <img width="1021" alt="image" src="https://github.com/user-attachments/assets/b051bfb9-d4d7-4aa6-aa22-1b0574178aa9">
+
+![image](https://github.com/user-attachments/assets/72562325-d714-4173-a92c-a5bbc159d499)
+
