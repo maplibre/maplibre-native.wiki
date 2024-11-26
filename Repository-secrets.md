@@ -1,6 +1,10 @@
 > [!NOTE]  
 > Last updated November 27, 2024 by Bart Louwers.
 
+This page documents secrets used by the workflows in the repository.
+
+## Shared
+
 SECRET | last used | Description
 -- | -- | --
 CODECOV_TOKEN | last year | Codecov token for coverage upload
