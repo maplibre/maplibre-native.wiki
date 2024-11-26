@@ -14,7 +14,7 @@ COCOAPODS_PASSWORD | last year | Cocoapods passport for Cocoapods release
 
 SECRET | last used | Description
 -- | -- | --
-NODE_PRE_GYP_GITHUB_TOKEN | 2 years ago |  Use for Node.js releases
+NODE_PRE_GYP_GITHUB_TOKEN | 2 years ago | Used for Node.js releases
 
 ## Android
 
