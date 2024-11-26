@@ -1,3 +1,6 @@
+> [!NOTE]  
+> Last updated November 27, 2024 by Bart Louwers.
+
 SECRET | last used | Description
 -- | -- | --
 CODECOV_TOKEN | last year | Codecov token for coverage upload
